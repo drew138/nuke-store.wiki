@@ -1,1 +1,2 @@
 De manera que el codigo sea consistente entre los diferentes archivos en la aplicaciones, se definen las siguientes reglas de programación:
+- Pascal Case para el nombramiento de archivos en todo el repositorio (a excepcion de migraciones utilizadas por laravel, ya que estas son auto generadas).
