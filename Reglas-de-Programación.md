@@ -1,3 +1,4 @@
 De manera que el codigo sea consistente entre los diferentes archivos en la aplicaciones, se definen las siguientes reglas de programación:
-- Pascal Case para el nombramiento de archivos de modelos, vistas y controladores en todo el repositorio.
-- Los archivos de models, controladores y migraciones deben ser generados a traves del cli de php artisan.
+- Pascal case para el nombramiento de archivos de modelos, vistas y controladores en todo el repositorio.
+- Los archivos de modelos, controladores y migraciones deben ser generados a traves del cli de php artisan.
+- Los controladores deben utilizar arreglos para asociar claves, con valores que se deseen transmitir a las vistas.
