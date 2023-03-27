@@ -1,5 +1,5 @@
 # 1. Logo
-
+[nuke-store](https://github.com/Drew138/nuke-store)/[src](https://github.com/Drew138/nuke-store/tree/main/src)/[public](https://github.com/Drew138/nuke-store/tree/main/src/public)/[images](https://github.com/Drew138/nuke-store/tree/main/src/public/images)/app_logo_white.png
 # 2. Modelo verbal definitivo
 
 # 3. Diagrama de clases
