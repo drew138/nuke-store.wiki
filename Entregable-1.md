@@ -11,7 +11,9 @@ NukeStore es una tienda online de armamento nuclear desarrollada utilizando el f
 # 3. Diagrama de clases
 ![Diagrama de Clases drawio](https://user-images.githubusercontent.com/28406146/233706208-8dad49bb-5265-4596-88f5-99dc610bb937.png)
 # 4. Diagrama de architectura
-![Diagrama de Arquitectura drawio](https://github.com/Drew138/nuke-store/assets/28406146/35267614-a618-41da-9673-d09aca82224e)
+![Diagrama de Arquitectura drawio](https://github.com/Drew138/nuke-store/assets/28406146/772fc198-db9c-49c4-8bee-d8c02794c40a)
+
+
 
 
 
